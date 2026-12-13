@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="100%">
+  <title>pi-durable — Run pi in Telegram</title>
+  <style>
+    text { font-family: "Mona Sans VF", -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    rect { fill: none; stroke: #d1d9e0; stroke-width: 1; }
+    .name { fill: #0969da; font-size: min(8.48vw, 11.5px); font-weight: 500; letter-spacing: -0.01em; }
+    .desc { fill: #59636e; font-size: min(7.65vw, 10px); font-weight: 400; }
+    .brief { display: none; }
+    @media (max-width: 128px) {
+      .full { display: none; }
+      .brief { display: inline; }
+    }
+    @media (prefers-color-scheme: dark) {
+      rect { stroke: #30363d; }
+      .name { fill: #4493f8; }
+      .desc { fill: #9198a1; }
+    }
+  </style>
+  <rect x="2.5%" y="2%" width="95%" height="96%" rx="5" />
+  <image x="6.4%" y="19%" width="11%" height="32%" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8BAMAAADI0sRBAAAAMFBMVEUbIk8GCUYiLFsMD0QCAz4GB0Jzxu2K3v5KU2tmcYg/RmA3r/Jzj60jitIuWZSC1XKsrI98AAAAB3RSTlMB+/5Eu5D+jXttkAAAAAlwSFlzAAAD6AAAA+gBtXtSawAAAspJREFUeJx11L9P20AUB3BHhr12QYr4UclWh4BQVVS6Y8QfULflD+iCB6Yy5LUlQgJ1ePEGQ8khlnjpcQtbGSwPLG1TuQsDHSIj0QEGEDPqVN35bJ/j5KZEH73ve/cj0bRRSx83no/GN45x9WiUvnWNu9+fRvDYqj2zvnV6Nixcf2GYfz1oJq2JKo6vucb9DUAz8T5UsvVVx1iIAaAZfYPPg9mOYV2vewCwEV3A9mS5pWs8WwCxtsI+wOarAl+uucbCvZdp4kGzW2p5HUuEjTDyAFoyW180TPtmXRpAGEYXAPBeZtee3N/llitkZ1L7qmAzDPlYAK3HWWP7h6RUo1O1WNOWzKzxRq6wV+xqaUbRPyLoY5bN1+sb2VY2BthbVu/BPJCaiM034WnpsMec74oCDF7W0nRYjAVwppy3iJ9WGsNAtuS+JzYPsKkOJs5mNhQXMTxb01bCUOyYz90qPQTJUXoiAPBueSgnkO56sqJa7TaKkmsx2PZE9X3XbvtRcnkgBrOqvnjbT5Irk99tF7uDrjuz/eR8qjsDsF3H9k7ZddeeDS8NitYXOKPYJsGk4rrT6JjRVQPRNz0bsU3IblGvO3VCrHMTEXHXrCMSQkierztThJCu0eCMlihW3J3n3/ZT5YukKxDHMzYnvuSIaTGv4Idbm4v5506F433+ZmpTNO6pTKR2dgTXGT3i6bJDO1OUbKcuJ2hn6kueLzmRSgPJjV3GRH++RHHcocgynrcZK+oJOYo7PgY5B5wVj/kuCmaCc4+50oClk4+bVCj3XqaIAUVLvGfXZH7qx0c9wvv6SH1ESz5JJ3WKjIqpfB6OVv6XumLy2pMHxo57lBdS9AvVdJf7yQP12SEi9UWy+ppckzKKJ//oTx5Myyr6U8Y4+3wuJTl7UbzeF9X+kN9B2p/3riQXTg9HqOx/WO2rzv9rVG3q3dHK5x+Y+T/IXyI46DrkvQAAAABJRU5ErkJggg==" />
+  <text x="19.8%" y="45%" class="name">pi-durable</text>
+  <text x="7.5%" y="80%" class="desc full">Run pi in Telegram</text>
+  <text x="7.5%" y="80%" class="desc brief">Run pi in Telegram</text>
+</svg>

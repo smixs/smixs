@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="100%">
+  <title>Second Brain — Voice notes to Obsidian</title>
+  <style>
+    text { font-family: "Mona Sans VF", -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    rect { fill: none; stroke: #d1d9e0; stroke-width: 1; }
+    .name { fill: #0969da; font-size: min(8.48vw, 11.5px); font-weight: 500; letter-spacing: -0.01em; }
+    .desc { fill: #59636e; font-size: min(7.65vw, 10px); font-weight: 400; }
+    .brief { display: none; }
+    @media (max-width: 128px) {
+      .full { display: none; }
+      .brief { display: inline; }
+    }
+    @media (prefers-color-scheme: dark) {
+      rect { stroke: #30363d; }
+      .name { fill: #4493f8; }
+      .desc { fill: #9198a1; }
+    }
+  </style>
+  <rect x="2.5%" y="2%" width="95%" height="96%" rx="5" />
+  <image x="6.4%" y="19%" width="11%" height="32%" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8BAMAAADI0sRBAAAAMFBMVEVMaXEGBUQDBT8XGU4JC0JwVsa1kvOSdN5ANIKhgeckHmjKp/lcS6SIbMbhvP2yxc7mGvOVAAAABXRSTlMA/c4+hmhITukAAAAJcEhZcwAAA+gAAAPoAbV7UmsAAAMiSURBVHicfdXPT9NgGAfwYvkD2MSkWXZg8eZpxH+A4V/g4V1XI958dVnYjb1WNpMe0Hc1O3joylxHUiP6pk5vDptXm3AAcWIIBxgg6G0JmZS7F0zHNvpj+Fw/eZ/v019PGcZdiavM5cVOctL1y3k6+vNj+NalyuUaMB+eGq6JSLkBIVwMDXN2ksvBbi3qwf7sNPfzXGEmH8yf5nZ72nVf/wTXze3XoiefnSS93IHrU8NyL/q/dt2Ni9w+w1eeu+EtaqI+jxq+XAhpQxzwyL2AQlETBvyN+nLTSJOKA17Yp+5saqI5w3AxSLqcmuKOQWQ3g6TlmiovEexlsN/Lz6aRJhPsZ3CeT1cKeYPgIAOBNiBdQcAgsuHPdipJqdk61LHOYUP2TN7zBspLRI88t6snUpCFmmYQqbQLWlb107UgKwbBdatDFdGyVsN+5hUOy+udaju7swQ/huPDONPIpq1Oy6bbE0O43oF0qZ09eWJ+vjqEo23zOAste7dNxwOjEendfOOYZqGtWdb2rfjNuPe09HQ3Y3bKtPLlV2Nbvx4Lx92nOembysNOOVNtf4fbd6XS3oSH9aet2jy1y3amAG8bRevPmLt5RH7Lw1bZMumSkpbeW6bmYkEhmCtUZo9+2Tm6s1myTeRmXiFYT85WTQGmc80ftok8LCgRLD1TUe4QqXdKVhp5mdfqEWyQVrlWSBWtByjAbx4aWOY2N0NFp7OflbfzmoHlUMiZCiGx4uPlmWrewPKR7eSiR3XVx4DPaBFjvpuLDmTeO/kyADx8GBHULr/40HT4mes0AHz5pcMVdB9v/c2PMVeI+zQA/IGgogJu4a2zjfwYw8SIh0EzqaK9I/z79OCrNsYwbIwL8MHZ2enegnNh3c205uPH5GxjWVRTDjNsgrhZUNFcE9dRJdV7m9nYQveRrA14ZhOJh/rNwXoCgJ9LRfuMZhBSpIvNe4Vb4wuKXp/pMUK1VfdeneaKtea4M8Q5q03PX4Wd5ORwnI2RLouq7P/nJJw52Vi0Kaii76yrSywiqLXVi4Xsq9Eb67PN8d7nO6RGiPwfZRjn0+rXP153UulPrqoBAAAAAElFTkSuQmCC" />
+  <text x="19.8%" y="45%" class="name">Second Brain</text>
+  <text x="7.5%" y="80%" class="desc full">Voice notes to Obsidian</text>
+  <text x="7.5%" y="80%" class="desc brief">Voice → Obsidian</text>
+</svg>

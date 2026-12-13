@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="100%">
+  <title>Visual Story — Build interactive decks</title>
+  <style>
+    text { font-family: "Mona Sans VF", -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    rect { fill: none; stroke: #d1d9e0; stroke-width: 1; }
+    .name { fill: #0969da; font-size: min(8.48vw, 11.5px); font-weight: 500; letter-spacing: -0.01em; }
+    .desc { fill: #59636e; font-size: min(7.65vw, 10px); font-weight: 400; }
+    .brief { display: none; }
+    @media (max-width: 128px) {
+      .full { display: none; }
+      .brief { display: inline; }
+    }
+    @media (prefers-color-scheme: dark) {
+      rect { stroke: #30363d; }
+      .name { fill: #4493f8; }
+      .desc { fill: #9198a1; }
+    }
+  </style>
+  <rect x="2.5%" y="2%" width="95%" height="96%" rx="5" />
+  <image x="6.4%" y="19%" width="11%" height="32%" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8BAMAAADI0sRBAAAAMFBMVEVMaXELEUUpL1fuR0X5iW0YEkL9aFfLqo4Ed2QJnWrx58C8Rj85u3v93VR2N0yE165C8sONAAAABnRSTlMA+uL++We5pjYLAAAACXBIWXMAAAPoAAAD6AG1e1JrAAACcklEQVR4nNXSMWvbQBQHcDfUH0ACQ0KCEhlCQlZBF0Ep2O1WiEPzCSq0eEqWA2Vyl96BoWSqrmjqcvCGhqCQDoJCuzQ2gkDpVi6gZiwtpFMjBCqnkxTZsvb2Dfbw0/u/d8e1Wv9FPeOPW+39Jr3POX+0d7zbwE8551/XbjYamHPOr3YStTmbf4mTT7vN/B2SPxuN/G0dkqTTyAdvIElfLOQljXM9TtPw98Lhg48/r1ZSml5czKa35e9KuhoRSicYzxytrW+Kv3vj+GaZUooxrl5cW9/JvJvGJyuUUhdjXEkfqMD0zVZ7LYlhO2f1jpXAARZtDsZhenlDZfro7ma0ngnAdAWPb+mEyO6RWk7X+r0AgHUJJpRiya+Ucrpm9XtnDjBdsEuy7PS4dM0unIjJgtdPbrfkaQXbVn/4HoBtZy6yT8Itpsj1NFu4WbiL8Yik3nHM9P2CC9dJthn1MB474jZyFvkOOGybungkv3kNTN0oWPQ7AGzZJaN8whTedUu2rX7gABxQz82Y0BjgYLdk23oSOOytF4aCiRcDIKXCdr8XsEMvDCfUFcqOULXbtvtDJDicUG8qdI6tITokwsNLAIRqbKJDTKQeZdypMRYqkhFigVJnL5S9Dgv8aJ4JHk+zuQgFvlFjcZtIJvvPT2uzCXZYrkbUqW/+Wawl5hqReDHK+Wy3UyRH2XNe0s6r/LLU/LUNtAcVLnfuFG95oM1x4BsyWdZeni+ZHflmVUX/+R0H1eRqfsbFiWYqyxf8wzej7rxKt0wUXdeS8/xV2zI/aAuSZQ18y/g1c6JWtdrKmWGcNvSK8er1w4Vz81pSm5L/xfoLK9TY9+geM1oAAAAASUVORK5CYII=" />
+  <text x="19.8%" y="45%" class="name">Visual Story</text>
+  <text x="7.5%" y="80%" class="desc full">Build interactive decks</text>
+  <text x="7.5%" y="80%" class="desc brief">Interactive decks</text>
+</svg>

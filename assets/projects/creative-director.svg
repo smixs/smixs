@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="100%">
+  <title>Creative Director — Generate ad concepts</title>
+  <style>
+    text { font-family: "Mona Sans VF", -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    rect { fill: none; stroke: #d1d9e0; stroke-width: 1; }
+    .name { fill: #0969da; font-size: min(8.48vw, 11.5px); font-weight: 500; letter-spacing: -0.01em; }
+    .desc { fill: #59636e; font-size: min(7.65vw, 10px); font-weight: 400; }
+    .brief { display: none; }
+    @media (max-width: 128px) {
+      .full { display: none; }
+      .brief { display: inline; }
+    }
+    @media (prefers-color-scheme: dark) {
+      rect { stroke: #30363d; }
+      .name { fill: #4493f8; }
+      .desc { fill: #9198a1; }
+    }
+  </style>
+  <rect x="2.5%" y="2%" width="95%" height="96%" rx="5" />
+  <image x="6.4%" y="19%" width="11%" height="32%" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8BAMAAADI0sRBAAAAMFBMVEVMaXEND0MpKj0OEEcHCUY7OkP+3Vj9wjdaWmifo679/PP3pSd9gY3T1NegaS/84JkuzIhxAAAABXRSTlMA/fxYodkKBl0AAAAJcEhZcwAAA+gAAAPoAbV7UmsAAALzSURBVHicddVNaxNBGAfwLbsfwJl2IWIVZupAwAqN+gGML1ehgw+u2PMs6KEgNAsuKFtY2JQo9FDIlPUqZWgpCjVgTi0IiaQXoWADHtqDFQo9KtSLzFakuzsZQg757TPPf+eFWNa54SCEJqxRw6EnJycHd0eozY4bQoTxlJlvaBUiPJwxFl/JVIiXxvLakbZ5tekfmMrdj5qfKvVr4bYh9rVs7qdKvQvHyzz2KGs8r9Sm/7DM9WxuIU7Vpv++3Lyeze135tUvsTCKX/n6exT7p36oecLMr9TvPw0hFtC4if35U/VMs4dNycPg0zvNW0mJaz+ECMUL3xfCP9yPigvnPBLimeg0AiHCSbU+btgwvxGIQIiXl1W7lO1+R4iP+hNsXfx6tfRmzpNGxn4wy7FhSx8EQRiEQbDlEtOGO0dBVz/wkxhPo33pjCtTlm164H4n7HSDBTzjYFQ+b/adQPPz8Vtua2O2uC52HWfVHxCqDod7Fwpcq6DjsNHtHjAGr9VagWtVj7zpdrsn0ds4eawK1c709x5JkyRpLa/ux0tqOccO+jLcIC0ppYxW19lwYzbHdW9XqajdGvQHy6t7bPgNnWenkrSGKhro6u3VnelviJznMTeJ54ZRry/lIPoOBLHc5GPYQ2SSNKVM5eQaogxybGPucsRQX8rtOYIBaD4a4pUd7gFiswi5ALyV623VsLvI6fVlSjADzpppvrpGMPOipTWEGPBqs80LzNzPzai5rdvOyTbNR7NqrLLCCWJa088USsz4WdtByhnwQnIHE4wBeFVKzoB5aT65jRAF4J5MKAB9vN/LV9tY/9zqxxQ4bcm4MLmNgbK+3AGgVam7l5g1e4sMaJImHIrJbRxPr1AGvC8XKQBQlDupNo451fOnuhQIyt8DG8cA1NvtaeUE3bRKzJtSrxdwcq94BTU306wtR+XLraO1OctCGa6frVcUgHNk0oz1QLgQ6j/rYkPbM3aBld42n3y0WladkgnjH9S/8rpR/wKK40LUzWErhQAAAABJRU5ErkJggg==" />
+  <text x="19.8%" y="45%" class="name">Creative Director</text>
+  <text x="7.5%" y="80%" class="desc full">Generate ad concepts</text>
+  <text x="7.5%" y="80%" class="desc brief">Create ad concepts</text>
+</svg>

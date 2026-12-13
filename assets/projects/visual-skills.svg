@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="100%">
+  <title>Visual Skills — Image &amp; video prompts</title>
+  <style>
+    text { font-family: "Mona Sans VF", -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    rect { fill: none; stroke: #d1d9e0; stroke-width: 1; }
+    .name { fill: #0969da; font-size: min(8.48vw, 11.5px); font-weight: 500; letter-spacing: -0.01em; }
+    .desc { fill: #59636e; font-size: min(7.65vw, 10px); font-weight: 400; }
+    .brief { display: none; }
+    @media (max-width: 128px) {
+      .full { display: none; }
+      .brief { display: inline; }
+    }
+    @media (prefers-color-scheme: dark) {
+      rect { stroke: #30363d; }
+      .name { fill: #4493f8; }
+      .desc { fill: #9198a1; }
+    }
+  </style>
+  <rect x="2.5%" y="2%" width="95%" height="96%" rx="5" />
+  <image x="6.4%" y="19%" width="11%" height="32%" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8BAMAAADI0sRBAAAAMFBMVEUfKlADCUMHBz8NEEUFBD4Rq78bu8sQg5oNTXIHK1wTa4VC1NgSl6xCnbxh6Oa34O2zHB8QAAAABXRSTlMB/alW1t7/CqcAAAAJcEhZcwAAA+gAAAPoAbV7UmsAAAPeSURBVHicddQxb9tGFABgmvIP6MUJLHqq3S7d4tg/oE4zNGOHd3FkodudDdAxkEEhRQgFCJQWRWhRW5mkoBTQIIlilVFSC8YBOoi0Ci/dDBVuxgYhqrno0uJISxYV+9YP7+7du3eP4+LFI3SXu3U9EHRd/+R27VJKbgtP7fwR9gHkz2/mTY1SkQD99uZgNATAPTx5d2M4v0oAYG/ikTs38gmw5RHauM9tbGwscjXiPqW/3n+EBPvOh9wFECkdITsHtJRMga9CRtZgj+CnNa+H6UIK/D1on44B90D3PZFQfPDxAmv4HUB/9wQAe+Ik/G6RybMW0EYOAPBk0v9qPpxfBQ2eaUBr0Q3eePRgPrmUQBTCuM7KA3uUHq7M7/4l2W9mhhFjArhPk9VffwFOGSJ+kruqzxwvadGhjF03qs/BR8ncIjZJpvV3kx2eYG59yG70uk52h1+PCe6T0TU/WuGW6xGbZHeIfya4F+RnvGxXttaFJoCYQZDJ4THB+9I1Pz7PIytI+1QpVSB7zKLneLmelU0/20nryGpoIGe6MM9L5Sfox5CQEbIc9R7sF33A+4XGtKpLhlyuiyGlZ7qurxIMhLE6LcuSobbrIIYEHMstYXZ/HEg/zCpmlNw6gBgegmOpVfYooiTPnmSpVnKqWQqiR+CsJLBoEqizdloWSlZVLhAQQ0rOKmUA2HeqjWk/pHYQMr9RupFjGTVpYBv09Ptp+NbWtvnTRNHY+QSctF4xfNGb5cZxvNnE4UWT4qOQwJldxF4vSHAL9iYX7HyPEqDea6mQYI39wHEu2h+/6UlJrrFuEf/T4DdfDL1+IElSgo8BIHuqwUj3j0JJCtTi3cVoIBpW3jf3/pIKsm2j64/Am+UhYQzK0QUdSMoqdBBC6GpS8WbrfBgzZawWMrau6yqKn403j4k0ZJz3GaehUwAQAzV+GN4sQjbIEQ2y3TM6kI2CBeAfWG4czp/k3WGgEA1wxqCDvOHUcnBqV9JqlF9qlTpGISDsegCDvJE32v4v9TzqxB23WSSOWaBTLuqu2yy9/RfpMad2ioedIszYUlxl7e0/yLrq19TjYlaWWjGP2pbrjl7OMZcSNOqSKdtu+/nLy/E1cw+EJo0UR9xtvEowtymwuZOx/MGoZrvtzuXlBSrNfeNtoQDwdNwaSHbEf/6O1PkJ9KlQhl25NZCUisFYFWZ/JT4/3QLXH0hSvtbtXL5Ha3M9Ee//ggKLXus2XqlIXxzv2/Y5HiiVlc+6zxESOonRGse3x5WH3LLlIkFPTNZ4bSD0kOO4HUtxKh8ER5+GpZvasStf3KDTlUJRq/wPHcr/ef4bjD4AAAAASUVORK5CYII=" />
+  <text x="19.8%" y="45%" class="name">Visual Skills</text>
+  <text x="7.5%" y="80%" class="desc full">Image &amp; video prompts</text>
+  <text x="7.5%" y="80%" class="desc brief">Art &amp; video prompts</text>
+</svg>

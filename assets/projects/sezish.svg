@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="100%">
+  <title>sezi.sh — Dictate in 5 languages</title>
+  <style>
+    text { font-family: "Mona Sans VF", -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    rect { fill: none; stroke: #d1d9e0; stroke-width: 1; }
+    .name { fill: #0969da; font-size: min(8.48vw, 11.5px); font-weight: 500; letter-spacing: -0.01em; }
+    .desc { fill: #59636e; font-size: min(7.65vw, 10px); font-weight: 400; }
+    .brief { display: none; }
+    @media (max-width: 128px) {
+      .full { display: none; }
+      .brief { display: inline; }
+    }
+    @media (prefers-color-scheme: dark) {
+      rect { stroke: #30363d; }
+      .name { fill: #4493f8; }
+      .desc { fill: #9198a1; }
+    }
+  </style>
+  <rect x="2.5%" y="2%" width="95%" height="96%" rx="5" />
+  <image x="6.4%" y="19%" width="11%" height="32%" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8BAMAAADI0sRBAAAAMFBMVEVMaXENCkUHCUUCBEMWFEb9kRL4ZAeLjJe9v8elp7JoODTg3t37tFpDRmdoa4O2WibBNh0QAAAABXRSTlMA/obLNqbemwsAAAAJcEhZcwAAA+gAAAPoAbV7UmsAAAKJSURBVHicfdXBS9twFAfwNOsf4G8OZIW2K/sHVvHkYazDf2CHdCCFnPoOQ5CdfomjBU/9haDgKUnFQBErFFaPRn7usIMbbAEZHsIcCXhqc7DQiwPZlpGWSWde+475kNcfed/3qyBMVLpECHkx+eQ/fUoGg6v5af4gq3Du7D2cwkWTM6Y7b5/gLz/mOudcP8ZfLyic647O2RX26+nnjV3OOWfq1jOMc8zUuH7Cdj/MISwuqJw5pqM79iOEUz+oFjd3jvULjD1mKw16QnUD5V5fVwyq7To9lEPaY5xzLVTw5ta1Vx8Yft+ex3jQt8LataFo3pTmgalZzPamN6/5dT80pjTXVINaKt68GNKAMcb2QmWIjHT5Dx14Nd8O+nWUf4eWatcNRfOHSwjLh4HCGLN7Rx+RvC1X5U5Q8+uXR+6rTnKky1A5j6Io+nUq4Qxr7lfOT12MRdIBkCRJcl1pmORCrtGuxlxxy90Ei3lZ2RizdNMl98OYOqh8bq7HR4siqZv46Kn22nkTRlWRuolFSLXhdfPf0boYyzNYzMPPGSwUOuEsFhfUOz6cyavfp3D8XdyzVWUGV6ShifIOjFzONnDOA5SrcsvbWUKZtAGglVM3k1EUF9RNSgghWWoiOY+5T3zfp+YWcjWls+omCSi1zOsL7GIr0m2PUlPzCUFiLpS8hkdN61sbhkjM0ySrGKbtXwJUkS0pHd1m320HZhNAkvcTXACI3hOVjeYyvB/FdD6O2a3KNuKprc6hDN3BwSxej2KVviS5DOMlwjkD43GO6k1ix4o3d+h+SpxcEDNQcccreAbIzVXMw5obVxlayEzEYv5mdPqotZhUQXhJMp24yCL+R7dSiNNCVib0LyaYb4FaGS2/AAAAAElFTkSuQmCC" />
+  <text x="19.8%" y="45%" class="name">sezi.sh</text>
+  <text x="7.5%" y="80%" class="desc full">Dictate in 5 languages</text>
+  <text x="7.5%" y="80%" class="desc brief">5-language dictation</text>
+</svg>

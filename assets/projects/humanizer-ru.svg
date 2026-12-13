@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="100%">
+  <title>Humanizer RU — Polish Russian prose</title>
+  <style>
+    text { font-family: "Mona Sans VF", -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    rect { fill: none; stroke: #d1d9e0; stroke-width: 1; }
+    .name { fill: #0969da; font-size: min(8.48vw, 11.5px); font-weight: 500; letter-spacing: -0.01em; }
+    .desc { fill: #59636e; font-size: min(7.65vw, 10px); font-weight: 400; }
+    .brief { display: none; }
+    @media (max-width: 128px) {
+      .full { display: none; }
+      .brief { display: inline; }
+    }
+    @media (prefers-color-scheme: dark) {
+      rect { stroke: #30363d; }
+      .name { fill: #4493f8; }
+      .desc { fill: #9198a1; }
+    }
+  </style>
+  <rect x="2.5%" y="2%" width="95%" height="96%" rx="5" />
+  <image x="6.4%" y="19%" width="11%" height="32%" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8BAMAAADI0sRBAAAAMFBMVEVMaXEwM1QLDUCci2EKC0ATFUXZu2b6+fj76o1cW2j89rR3eYzq0nqbnai/wMne3+LgIou7AAAABnRSTlMA/vv+p02etDHSAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAD1UlEQVR4nJXUwUtjRxwH8BySP2AmWzWk2e1MViG06xIDYSMe7Gt62JuIHnqUwJB0c/HSqZWsFMH++kgP8x5Ynqm9CPZ1sId4qISQ9CCEpw2FeBErulAoIqLSvQRZ1pSX5CVxq0Ln+uE7M7957/dzuf7fUu5Vd+nT+3hyHw/eE37EM/f4ZD/nGe3O/ZV+fp8r+5xzfo3v8I9t5fwaf3CbeoZbzDN44l2KT0xNOcxnx29qXKHvKbTD8zfYTXwXF5tjvzu8cN1b/BRBx0dFkVzrcONBr241MNEG4IXDF/W/u0yOr8QR0QZixOHGyV4PX+8FFggeELiz+cletzJy9ZRrFGEfEo/qbe/l2vdvsQ4p6n+Dyy1f0LqbY1rf0wHUF6HGGW5zT2HT0+JXsFcicHmea/Jc77O46Yqt1aVw4PIsYOdfP+559M9WTIAlxtgMXW28Wa1z/po+7vInqgRYNGKGFsKrjati/aXxRyHu5D1B+MmEJYIpDRyR4/pZbn7IktS5nScIIAFGcsUC2j8ngctDPMTYd/nxLoOEVK5YFOUzikqNWjDK4OvBHla/Aq14WMA0mBxZncdexlJtjkeTtstfUK5UKPRBghoG1hOiXRxZj1oA8I3c9hePDoYAtokhfClKm6w8W8O67SC/NYySngRYRCJC/YLa/Hw35deiTZY7hoGeAag/4wgxmux+fx3175GWmxCJJAHUL0ciRCCbldEd5PutFhqzXW1+GtVk4Ta7gxsCaVs14U2ClbVfF0BWWozs8DYansW+DPba5YE0VVlh6XAkbN/cHVqKHfprq+IgsKmnwQIpZZYxFtZjPm3CNfnRolhAaEug/r+QF7IA6heMsXTYFxkbmXCF1sIIPZxF5XmCXxGvBaCuM8ZYIsJYkwUyAqdG6VygY0MsW21mCZZu80vykGtPMpjwOao7zFqcTaHL84PisVH4URRLF0K/ybtmuMzn0Ekeb+XRU54Pdbh5dnZXojLn2pNZhDIEIa9p/5OMscrMuMtFolX1MPSqfug/K4rzXB6NbrSzsQcTLpcShKrcIfv8dJhvhur/INkKpyvUHj+eKT1pmTvGycKpUXpraMuypQnUGl5uZdmyZM1Xz4hyhqBRs7W15rSBG0ezljz48OQUIbTSCm/jbhNN0+UsyAN/HiHfn82LVZy/sOWhsaolZxBCfbJis+hpsGaH/mBZ5gxCn68zlu6e63RR/Hm0aqkx3bTDI++oPchJNWtJaZ8803uus6Z8Y1XLDsduU5dHGbKqGyzN6O2z3KP0WWY18Z9J3bm+okd0LX6H2nlKB+8K37r+BdaHAcbyKPKHAAAAAElFTkSuQmCC" />
+  <text x="19.8%" y="45%" class="name">Humanizer RU</text>
+  <text x="7.5%" y="80%" class="desc full">Polish Russian prose</text>
+  <text x="7.5%" y="80%" class="desc brief">Edit Russian prose</text>
+</svg>

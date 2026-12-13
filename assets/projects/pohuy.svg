@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="100%">
+  <title>POHUY — AI swears in Russian</title>
+  <style>
+    text { font-family: "Mona Sans VF", -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    rect { fill: none; stroke: #d1d9e0; stroke-width: 1; }
+    .name { fill: #0969da; font-size: min(8.48vw, 11.5px); font-weight: 500; letter-spacing: -0.01em; }
+    .desc { fill: #59636e; font-size: min(7.65vw, 10px); font-weight: 400; }
+    .brief { display: none; }
+    @media (max-width: 128px) {
+      .full { display: none; }
+      .brief { display: inline; }
+    }
+    @media (prefers-color-scheme: dark) {
+      rect { stroke: #30363d; }
+      .name { fill: #4493f8; }
+      .desc { fill: #9198a1; }
+    }
+  </style>
+  <rect x="2.5%" y="2%" width="95%" height="96%" rx="5" />
+  <image x="6.4%" y="19%" width="11%" height="32%" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8BAMAAADI0sRBAAAAMFBMVEUjHEgHCEAuMVC0Nn+FJGQTEEMKBz/uarb8RJ79f8X/S6fZGY0EAQpSF1ndP5Y9ETCx0rKdAAAACHRSTlMB/PX//lSc/t1VsEEAAAAJcEhZcwAAA+gAAAPoAbV7UmsAAALDSURBVHicfdVPaNNQGADwKLRnX9yfU8EE9F5asG6lZQoq/SOLUG/COnA3TwojA08Kfkacx/QbeJqHx4OtV6WwU0/yZtgf3GEtMioYB+sQr2OTvCRNuqb5rr987335kvc9SYoOZWEMuKFMSXGhKPPxfCOW1WsxqsnKeF5aqsvjsxcJIeq47CsktXwkq2Oya0+7Or6Sx2Q/IdOIuDxHSAQnSCpzBxHxRSZ7f9CXq16Dkyr57aCIT5M+14l4ksgHJurCTEQz7aUniNPgRK37wBMn1uDkmbemTOalZJ24iSicAsCOz8qtJDkItsU1gDCrRD7wSUc0mAEARsDKBKLu7doQqQFrsqrKoizd3zbMdVlV1WlE03mdFUEhTlRlVb3r9BJxBYABBQjtTbJOtiit4QAFgJ494JR5JKvXQ0VRMCozjPqML//KtxHRRUaBGpX+xbnPb5fTKcQ1Rp1lV/sA/eNKhn/3ufUVUReNoox+5KV1/i3P24PFW190d19qZO81eWn1Z7vD9wJu/TFN91U7201egg3OraC0VmvLWZtRly17Nc/5xTkbcOtdA6BXAKNjnXLLLuT5BQ/zVgOMszY1Opw7pXFeCJU24JMzq+Jwu5Mrwyjn+XaTP3RebIZGMJxtNzm3+8eVXNDz8N5WkfNjgxVDn+RSadx2vmoEs1NuFfk/2/sfRliUVvL0143RxQM20gtDXN1zmvq5mnN13TuDHns9Z0z8qcb6jncufe60KfQK3m/c3fUPaLgthquvM7s3pQgW67LNtHui3XlRdjn7yGXW607WQhPj0CuN+e0gQ3NFORTsxvu50MIiHk/MDjhTnFoaVilRP/R5k0yNDurE832XjWotaoxrsj10pKXL+RMAWYAPg1l2KRb3q/sA3kcajSQhOQB/0o3GvFaGjZj7QyvTo5jLS5t9E3d3ad0fcVeXRiKS/wOyzy7PcmSUKwAAAABJRU5ErkJggg==" />
+  <text x="19.8%" y="45%" class="name">POHUY</text>
+  <text x="7.5%" y="80%" class="desc full">AI swears in Russian</text>
+  <text x="7.5%" y="80%" class="desc brief">AI swears in Russian</text>
+</svg>

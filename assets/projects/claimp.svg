@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="100%">
+  <title>claimp — Plan DJ sets on Mac</title>
+  <style>
+    text { font-family: "Mona Sans VF", -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    rect { fill: none; stroke: #d1d9e0; stroke-width: 1; }
+    .name { fill: #0969da; font-size: min(8.48vw, 11.5px); font-weight: 500; letter-spacing: -0.01em; }
+    .desc { fill: #59636e; font-size: min(7.65vw, 10px); font-weight: 400; }
+    .brief { display: none; }
+    @media (max-width: 128px) {
+      .full { display: none; }
+      .brief { display: inline; }
+    }
+    @media (prefers-color-scheme: dark) {
+      rect { stroke: #30363d; }
+      .name { fill: #4493f8; }
+      .desc { fill: #9198a1; }
+    }
+  </style>
+  <rect x="2.5%" y="2%" width="95%" height="96%" rx="5" />
+  <image x="6.4%" y="19%" width="11%" height="32%" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8BAMAAADI0sRBAAAAMFBMVEVMaXEGCj9PdXwoPVgGCUAJCkAVGEUnLEVTpYiK47A7WWqu78h9xaRitZP7GieiIjScAcSlAAAAB3RSTlMA/v7+wWgtk9dcNAAAAAlwSFlzAAAD6AAAA+gBtXtSawAAAsVJREFUeJzt1L1P20AUAPBb4v3ioCDTJQ4SSWBxXCkoUiVSKEidQEoZOoEU2EOGkzK0Ihm4oHjpxMNmSDKALDG0HUrkLO3EhSxkSioydzNjtqY6n6HhI/8Bbzr7p/d893x3CL0EQmgDb03ug5RLRqcme2CaWQfvJupaHAAm5Qcy5wAA1tzqs7zmKYBV20Rod/eRZheEAvwKrUsZ/FBz6c4BIbqeqvahHVpZ6D6Y4o6iYj+CDNqy05oa5+WSRvzARWbqcDTGgeUBDgssqikcBC3eHeOPlbKvZE9NpHBci5X+c/bNBb4rnVQbKRJMf1fJkkBpIwk/77SgJggh+ZlIKVYT3csGGZwKHI2G6QbnjhLtf1nZRAjtvmdgCf3ruu6QD5Rvig7m3NQWkvYYwLE3sc+u67q3fDTztQJwYkWW0FsGd/zJ/UNcl9eePwU4KaVhFk03x/hWcLgjg1WKJs39cfaLYzz/Q7Y6iUVmRlDQuWfut0O52WnL8knijP9apNw4AMcyX7KdGo2G+XM4xAUZumBatIaUXr9pHSsp3i+vI/2SRooKgOn0DM7GVROudZJW1RT/gq2RQi0O4FzeeEwNE9pKVCQTkicFu8CY0zNGgqkBkLcbtt/Zgl17BeYRNYYDwbRq/sZJ26tN0rYmV5wLSqna1VBukVJK+841JsW6qqp1LR+uOBZ/2dNWUWCtzodXrSgOF3Rd17G8YLZ4SRoNrSO0HY5RSo0rh0a8nXgWh+YlpXQwxxVJO4rh5TetDg8wmzx3UPaU75ai54x3H0DkGglf+alOcq7y7gM4R/yhHOJbxY+MV7/qAGNOi+d6s7oPaaMolucILT9QhKSMv3yulM6OVRbnBJ977rUj72/x8TO4zJfPOJ+uPnM/5OSYyK6tPEV+HGSD8+Gku2lb7rHBfuh5REjK6vXG6w+TGEkY46eTfgn0OP4BCVSb59OV9HUAAAAASUVORK5CYII=" />
+  <text x="19.8%" y="45%" class="name">claimp</text>
+  <text x="7.5%" y="80%" class="desc full">Plan DJ sets on Mac</text>
+  <text x="7.5%" y="80%" class="desc brief">Plan DJ sets</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="100%">
+  <title>Skill Conductor — Build &amp; test AI skills</title>
+  <style>
+    text { font-family: "Mona Sans VF", -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    rect { fill: none; stroke: #d1d9e0; stroke-width: 1; }
+    .name { fill: #0969da; font-size: min(8.48vw, 11.5px); font-weight: 500; letter-spacing: -0.01em; }
+    .desc { fill: #59636e; font-size: min(7.65vw, 10px); font-weight: 400; }
+    .brief { display: none; }
+    @media (max-width: 128px) {
+      .full { display: none; }
+      .brief { display: inline; }
+    }
+    @media (prefers-color-scheme: dark) {
+      rect { stroke: #30363d; }
+      .name { fill: #4493f8; }
+      .desc { fill: #9198a1; }
+    }
+  </style>
+  <rect x="2.5%" y="2%" width="95%" height="96%" rx="5" />
+  <image x="6.4%" y="19%" width="11%" height="32%" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8BAMAAADI0sRBAAAAMFBMVEUkIU4MDEYLDEADAzvNpfeVdc7fuPs2MXD8+/x9c66xkt75kxpbUpNHJjHEcCSGSScS8fgRAAAABHRSTlMB/V+2qRK2XgAAAAlwSFlzAAAD6AAAA+gBtXtSawAAA6NJREFUeJy91D9vGmccB/AreQM5R/SRMQc4fgOxl07dvjyuT16QeLBsudvD1UYsT2vrdIi26tKQbEh20VlZkM5Gtbx4PgFCJXaJ6ICqKgNFFVOHkyIx46F6HjDYTZytvZHP/f5yz6Np/+8T0sWzj+iqU9MTH1GLXiw8qIcU2Es9EL4apoDFsx8MD606HLAs0F8eqKvUsj6QfVKXcuTswv7CQ3VBayfX3jfvZ4bKDNNO7xbWEw8o8lHXdfL3N7damNQ1PeSJ6zq5r++p7MriwHURm4bTcaxy4t/zcmD9Tb5tClscYP3xHT2b1m25bhe7OvGQnI22HJbKqQWTuG4FSfeYA7ejLYdVz3TjGCZx3AoAvgNUVe+hlWhG1c1et9qwi10bgBnm2JDZQ6vRDFdd1QovFrFl2zIXXnmA/Fsehb2JmsJ1r5G0xRFAazqhqCU0jdDbrkTHLR+BMQA5YzA4RP6xpkW5nCjb4abtSAb1gOrY90dX5hNNI2eWBbP4qo2WrbqiXeTijUG/EeXlhEbYFxw1Z7+IdSIiHMCFV+0Pu0bw93n+mUZYhtNWx62kzWs7LZtOduP+n0jFG+HcgkZYmkNIxvm5VJhG0GwjKRqEtjTCGIcoSgbtqOh+o54BrfVH50IyRdnuFtUyqFxP4NczQDJWLyhO801bRGTTW50M8KXvv/UAatQjihlHSz8DsKHrixypcTMiP5zfGuEJU5zuyNytwB8eYcMgaVB+mhpHJ3wGUBfIxxpBIwxUDgF+ylLjnq44LRvyaCsYGcENhwnKGWM/9y/XFDMObFxtxZqLqVj9StY9ZYxtxy7lUhlj8tvv6MHI24/XD25Vn3EGoOWx/wdHK4jynPxpW9gz3rGQjPvvwhy18Y3SC+G8nPOPWF/ymwfA/tLwWMVG9ubMMvyrJX/4E8C/G76WdcOl0h3e4fsx/wag1veXr9mucEr3mFm0PGiD8nPRfHOhtPS8P0xoRA4hF7fZ9eREoumIyJ7kH8bDhPaZ7ESNBuROGdsKeiq2VKqOewntETlRziebZNV+b6Ilw38iTxhR8XS6KzHnpjqjE89MVe+PphyvT+6PFenprNI1LX75q9Ln/dH0BK+QE8UXYk3TPm9+qvhb//fZ+SfHO0m2LWSx5eCtDK/06/Obb5mksxPVQrEm0XVi+KM7N9uKsyszq1ffNQaDv/zGvWtT16eqhYyx7/vN3r1r8enTeSZjMBj0bt9+//lE1/XZrfbfPf8Atpzo0nkPFroAAAAASUVORK5CYII=" />
+  <text x="19.8%" y="45%" class="name">Skill Conductor</text>
+  <text x="7.5%" y="80%" class="desc full">Build &amp; test AI skills</text>
+  <text x="7.5%" y="80%" class="desc brief">Build &amp; test AI skills</text>
+</svg>

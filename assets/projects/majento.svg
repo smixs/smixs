@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="100%">
+  <title>Majento — AI agents for business</title>
+  <style>
+    text { font-family: "Mona Sans VF", -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    rect { fill: none; stroke: #d1d9e0; stroke-width: 1; }
+    .name { fill: #0969da; font-size: min(8.48vw, 11.5px); font-weight: 500; letter-spacing: -0.01em; }
+    .desc { fill: #59636e; font-size: min(7.65vw, 10px); font-weight: 400; }
+    .brief { display: none; }
+    @media (max-width: 128px) {
+      .full { display: none; }
+      .brief { display: inline; }
+    }
+    @media (prefers-color-scheme: dark) {
+      rect { stroke: #30363d; }
+      .name { fill: #4493f8; }
+      .desc { fill: #9198a1; }
+    }
+  </style>
+  <rect x="2.5%" y="2%" width="95%" height="96%" rx="5" />
+  <image x="6.4%" y="19%" width="11%" height="32%" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8BAMAAADI0sRBAAAAMFBMVEVMaXEEBz4aGU2lFG0HCj4KCkETEkFOVG38CHfOD3lob4kvOmJECVF0FmL1WqROntvvugYAAAAAB3RSTlMA/vn/c7szD4tmgAAAAAlwSFlzAAAD6AAAA+gBtXtSawAAAttJREFUeJx91U9M01AcB/AuAc62CCYMEltBAzMm4EFqasSDnhnBk5pgMr2Pyy+0MSTu8lviOKwH98g00UuTemoT07idHAe2IAfYQQiZFy5gQg+eBA8zr68t+9vfZUs/+X1/7728bhzXUUl+lOtfg7uNvZX+/OzY/B3RPvaJv3O1P0/cg7Uo3nBPoxgxE816NGej2I2eveH2C08uRs1OSZMRPJA00wt9NzYgqYZ2nfKDHpwSSgbAFDeR3ZO6OSVSBWthfDZuTnXPdaiC9pSPq7C62Dm3RBEAxLgBoI32mEvLSpj0Q1pJCTdD9ZMBrLinYC2Lju1fqYFk0Cv6CmneMdILjGMzofpfVnm6lMmA25NB4724rz4LLDCuBup4KRYbHtul7VLYK/pL0ZYZ17Zbk8XgCIAdXqz61gDeV2BzvWKHF6tmbmm32ROwgyMAAM07mVg1G//SKHUpgETbY1Wc1ao79Hn5MpmWeIVxsVxVutX+7nN25yBT6kgGu170GYtV3DZEtV1JyLkDnANxu1W3SMB3ERHfjYlzRpsSnyt1RMzuWB9mWpKJUvP56OIAEees7LXWZHs64OZfRMzwhbwRqv7zX8jr55k6ZhuYU8O579f/BKwn1nLSFp1PL45dJ4SQzWZaDjZ2Np1r2nR+3vB6FUkuJn5d7vskt34xryMWHXuL6IogyvphuDEam2ieHBUQK3RVgmPJhdNWxuPy/P03iB8JIZUypGU6n3GNMp7NP2x+Q5fo+46jMlYoD4p0Ubhxst88R5fkHVBNjxXBu02pJN0U4mZ5DV1SBNP0upUR/z1JjR96fjxMWTVN2q1IT4KX8BXv5aNM2TRMw5LDXo7jhh6/kD2ns4GGN1qU47hH4yGrhmqmhTCZ9S8NB2yA+Vnq/L8YWhouBOFae7L/K7DLuKdy3BB1lxRXhdc9lOO4pRsFl+S75ob9Ys3VK72SWaWeN36wl753veRH2qP/A1CNCzUkZlEgAAAAAElFTkSuQmCC" />
+  <text x="19.8%" y="45%" class="name">Majento</text>
+  <text x="7.5%" y="80%" class="desc full">AI agents for business</text>
+  <text x="7.5%" y="80%" class="desc brief">Business AI agents</text>
+</svg>
